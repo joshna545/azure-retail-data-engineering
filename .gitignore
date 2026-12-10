@@ -1,0 +1,10 @@
+*.env
+.env
+*.pem
+*.key
+secrets.json
+local.settings.json
+.databricks/
+.DS_Store
+Thumbs.db
+*.log
