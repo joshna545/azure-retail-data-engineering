@@ -1,0 +1,5 @@
+Total Sales = SUM(SalesData[total_amount])
+Quantity Sold = SUM(SalesData[quantity])
+Transactions = DISTINCTCOUNT(SalesData[transaction_id])
+Average Transaction Value = DIVIDE([Total Sales], [Transactions])
+Customers = DISTINCTCOUNT(SalesData[customer_id])

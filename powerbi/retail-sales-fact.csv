@@ -1,0 +1,31 @@
+transaction_id,transaction_date,customer_id,customer_name,city,product_id,product_name,category,price,store_id,store_name,location,quantity,total_amount
+1,2025-03-31,127,Rohit Mehta,Bangalore,8,Desk Organizer,Accessories,399.0,4,Downtown Mini Store,Pune,4,1596.0
+2,2024-11-12,105,Riya Singh,Chennai,3,Yoga Mat,Fitness,499.0,4,Downtown Mini Store,Pune,5,2495.0
+3,2025-05-01,116,Rakesh Kapoor,Kolkata,2,Bluetooth Speaker,Electronics,1299.49,2,High Street Store,Delhi,3,3898.4700000000003
+4,2024-11-02,120,Alka Mishra,Hyderabad,8,Desk Organizer,Accessories,399.0,1,City Mall Store,Mumbai,1,399.0
+5,2025-03-17,105,Riya Singh,Chennai,5,Notebook Set,Stationery,149.0,2,High Street Store,Delhi,1,149.0
+6,2025-01-04,110,Deepak Nair,Mumbai,7,Smartwatch,Electronics,4999.0,3,Tech World Outlet,Bangalore,5,24995.0
+7,2025-01-01,110,Deepak Nair,Mumbai,7,Smartwatch,Electronics,4999.0,2,High Street Store,Delhi,5,24995.0
+8,2025-06-08,126,Bhavna Nair,Mumbai,7,Smartwatch,Electronics,4999.0,5,Mega Plaza,Chennai,2,9998.0
+9,2024-10-08,123,Arjun Yadav,Ahmedabad,1,Wireless Mouse,Electronics,799.99,3,Tech World Outlet,Bangalore,2,1599.98
+10,2024-08-27,124,Kavita Sharma,Kolkata,2,Bluetooth Speaker,Electronics,1299.49,2,High Street Store,Delhi,5,6497.45
+11,2024-08-11,102,Nina Joshi,Mumbai,1,Wireless Mouse,Electronics,799.99,3,Tech World Outlet,Bangalore,2,1599.98
+12,2025-05-26,108,Rahul Verma,Kolkata,5,Notebook Set,Stationery,149.0,1,City Mall Store,Mumbai,4,596.0
+13,2025-05-04,104,Karan Patel,Hyderabad,3,Yoga Mat,Fitness,499.0,3,Tech World Outlet,Bangalore,4,1996.0
+14,2024-07-17,120,Alka Mishra,Hyderabad,1,Wireless Mouse,Electronics,799.99,4,Downtown Mini Store,Pune,5,3999.95
+15,2025-05-19,121,Sanjay Patel,Chennai,6,Water Bottle,Fitness,299.0,5,Mega Plaza,Chennai,5,1495.0
+16,2024-11-29,118,Vikram Mehta,Mumbai,6,Water Bottle,Fitness,299.0,2,High Street Store,Delhi,4,1196.0
+17,2024-07-10,109,Pooja Mehta,Delhi,8,Desk Organizer,Accessories,399.0,5,Mega Plaza,Chennai,5,1995.0
+18,2024-09-05,103,Sonal Sharma,Bangalore,1,Wireless Mouse,Electronics,799.99,4,Downtown Mini Store,Pune,3,2399.9700000000003
+19,2024-07-14,116,Rakesh Kapoor,Kolkata,8,Desk Organizer,Accessories,399.0,4,Downtown Mini Store,Pune,4,1596.0
+20,2024-07-30,130,Tanvi Kapoor,Pune,5,Notebook Set,Stationery,149.0,1,City Mall Store,Mumbai,2,298.0
+21,2024-10-02,105,Riya Singh,Chennai,1,Wireless Mouse,Electronics,799.99,3,Tech World Outlet,Bangalore,5,3999.95
+22,2024-11-16,107,Priya Kapoor,Ahmedabad,9,Dumbbell Set,Fitness,1999.0,3,Tech World Outlet,Bangalore,4,7996.0
+23,2025-04-30,122,Tina Kapoor,Pune,9,Dumbbell Set,Fitness,1999.0,4,Downtown Mini Store,Pune,2,3998.0
+24,2024-07-14,125,Tarun Verma,Delhi,1,Wireless Mouse,Electronics,799.99,5,Mega Plaza,Chennai,1,799.99
+25,2024-12-13,116,Rakesh Kapoor,Kolkata,8,Desk Organizer,Accessories,399.0,4,Downtown Mini Store,Pune,5,1995.0
+26,2024-09-21,126,Bhavna Nair,Mumbai,6,Water Bottle,Fitness,299.0,2,High Street Store,Delhi,2,598.0
+27,2024-10-10,127,Rohit Mehta,Bangalore,8,Desk Organizer,Accessories,399.0,1,City Mall Store,Mumbai,1,399.0
+28,2024-11-15,101,Ravi Yadav,Delhi,7,Smartwatch,Electronics,4999.0,5,Mega Plaza,Chennai,3,14997.0
+29,2025-06-03,119,Kunal Nair,Bangalore,9,Dumbbell Set,Fitness,1999.0,4,Downtown Mini Store,Pune,2,3998.0
+30,2025-03-16,116,Rakesh Kapoor,Kolkata,8,Desk Organizer,Accessories,399.0,4,Downtown Mini Store,Pune,5,1995.0
