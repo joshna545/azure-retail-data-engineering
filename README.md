@@ -1,5 +1,3 @@
-Azure Retail Data Engineering project overview.
-# Azure Retail Data Engineering Project
 
 ## Project Overview
 An end-to-end retail data engineering project designed to integrate data from multiple sources, process large datasets and prepare business-ready data for sales analytics.
